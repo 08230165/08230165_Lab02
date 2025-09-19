@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pema Cheki - Personal Portfolio</title>
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- (Optional) Google Fonts matching your CSS vars -->
+  <!-- Montserrat (headings) & Open Sans (body) -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<!-- Add a unique class to target homepage-only CSS -->
+<body class="home">
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <a href="index.html">Pema Cheki</a>
+      </div>
+      <ul class="nav-menu">
+        <li class="nav-item">
+          <!-- Mark Home as current so you can style .active if you want -->
+          <a href="index.html" class="nav-link active" aria-current="page">Home</a>
+        </li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="education.html" class="nav-link">Education</a></li>
+        <li class="nav-item"><a href="skills.html" class="nav-link">Skills</a></li>
+        <li class="nav-item"><a href="projects.html" class="nav-link">Projects</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hamburger" aria-label="Menu" aria-expanded="false" role="button" tabindex="0">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Home Section -->
+  <!-- Give the hero a unique ID so you can target just this section if preferred -->
+  <section id="home-hero" class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Hello, I'm <span class="highlight">Pema Cheki</span></h1>
+      <p class="hero-subtitle">B.Ed in Information Technology | Future ICT Educator | Innovation Enthusiast</p>
+      <p class="hero-description">Future ICT Educator committed to innovation and lifelong learning.</p>
+      <a href="projects.html" class="cta-button">View My Work</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2024 Pema Cheki. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
